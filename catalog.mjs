@@ -1,0 +1,1 @@
+export const catalog=[["flow-scope","StudioToken","Token flow analytics","Explore live ERC-20 events, move sample units and reconcile the ledger with contract balances.","Only local token events are indexed. Amounts have no cash value."]];
