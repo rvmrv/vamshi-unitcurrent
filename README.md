@@ -27,3 +27,7 @@ Only local token events are indexed. Amounts have no cash value. Roles are simul
 ## Practical walkthrough
 
 Transfer 250 units to Design, inspect its account report, then try to transfer more than the reserve holds. Balances are reconstructed from Transfer events and compared to contract balances. Volume excludes the opening mint. Export the event log as JSON before resetting the session.
+
+## Continuous checks
+
+[Verification runs](https://github.com/rvmrv/vamshi-unitcurrent/actions/workflows/verify.yml) test this repository on changes and check the public deployment daily.
