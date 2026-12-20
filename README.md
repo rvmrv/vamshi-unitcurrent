@@ -23,3 +23,7 @@ Open http://127.0.0.1:8080. Tests rebuild the client. Deploy dist as a static si
 ## Scope
 
 Only local token events are indexed. Amounts have no cash value. Roles are simulated, with no wallet or external network. State clears on reload. Use sample data only. Independent AI-assisted portfolio work without a third-party audit. Do not use for real funds or protected records.
+
+## Practical walkthrough
+
+Transfer 250 units to Design, inspect its account report, then try to transfer more than the reserve holds. Balances are reconstructed from Transfer events and compared to contract balances. Volume excludes the opening mint. Export the event log as JSON before resetting the session.
